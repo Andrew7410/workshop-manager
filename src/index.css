@@ -1,0 +1,38 @@
+/* Apply black and orange gradient globally */
+body {
+  background: linear-gradient(135deg, #000000, #ff8c00);
+  color: white; /* default text color */
+  font-family: Arial, sans-serif;
+  margin: 0;
+  min-height: 100vh;
+}
+
+button {
+  cursor: pointer;
+}
+
+input, select {
+  margin: 5px 0;
+  padding: 5px;
+  border-radius: 3px;
+  border: 1px solid #ccc;
+}
+
+.previous-jobs {
+  margin-top: 30px;
+  padding: 10px;
+  border-top: 2px solid #ff8c00;
+  color: white;
+}
+
+.previous-jobs table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.previous-jobs th, .previous-jobs td {
+  border: 1px solid #ff8c00;
+  padding: 5px;
+  text-align: left;
+}
+
